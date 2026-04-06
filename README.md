@@ -1,10 +1,10 @@
-# 🚀 Arduino SumoBot – Complete Competition Guide
+# 🚀 Arduino SumoBot 
 
-**Autonomous Sumo Robot** – Aggressive attack, smart line avoidance, and efficient patrol. **Competition ready!** 🥇🤖
+**Autonomous Sumo Robot** 
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 - [Features](#features)
 - [Parts List](#parts-list)
 - [Wiring Overview](#wiring-overview)
@@ -19,7 +19,7 @@
 
 ---
 
-## 🎯 Features
+## Features
 
 - **Front Attack** – Push enemies with full PWM if they are <60 cm.  
 - **Line Avoidance** – Front IR: spin; Back IR: move forward.  
@@ -52,7 +52,7 @@
 
 ---
 
-## 🔌 Wiring Overview
+## Wiring Overview
 
 - **IR Sensors**
   - Front Left → Arduino A0
@@ -72,7 +72,7 @@
 
 ---
 
-## 📡 Pin Connections
+## Pin Connections
 
 | Component | Arduino Pin | Notes |
 |-----------|-------------|-------|
@@ -87,20 +87,20 @@
 
 ---
 
-## 💻 Software Setup
+## Software Setup
 
-### 1️⃣ Install Libraries
+### 1 Install Libraries
 - Open Arduino IDE → Tools → Manage Libraries → Install:
   - `Ultrasonic` by Ivankuznetsov
 
-### 2️⃣ Upload Code
+### 2️ Upload Code
 1. Open `SumoBot.ino`  
 2. Tools → Board → Arduino Uno  
 3. Tools → Port → COMx  
 4. Sketch → Upload  
 5. Open Serial Monitor → 9600 baud
 
-### 3️⃣ Power Sequence
+### 3️ Power Sequence
 1. Upload via USB  
 2. Disconnect USB  
 3. Connect 7.4 V LiPo battery to L298N  
@@ -108,7 +108,7 @@
 
 ---
 
-## 🧠 AI Behavior Engine
+## AI Behavior Engine
 
 **Priority Decision Tree:**
 
@@ -121,7 +121,7 @@
 
 ---
 
-## ⚙️ Configurable Parameters
+## Configurable Parameters
 
 ```cpp
 #define WHITE_LINE_THRESHOLD 700     // IR calibration
